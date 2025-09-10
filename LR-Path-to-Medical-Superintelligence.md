@@ -22,3 +22,4 @@ In the paper, the authors compare the performance of the model against human phy
 * MAI-DxO (using OpenAI o3) achieves 80% accuracy at $2397 cost and 85.5% accuracy at $7184 cost
 
 ### Critique
+Clearly, the MAI-DxO process is significantly more effective when compared to o3's default thought process. This is because it reduces meaningless test orders, thus reducing cost while maintaining relatively high accuracy. This is interesting because, by default, OpenAI's o3 is a thought model ie. it asks itself questions and converses with itself before returning a response. The findings of this paper demonstrate that an agent-based approach in combination with a thought model is efficient. However, I think that using a regular model (instead of o3 or another thought model) in combination with MAI-DxO would still yield the cost-reductions but would significantly reduce the process runtime, given that thought models are already time consuming to run in and of themselves.

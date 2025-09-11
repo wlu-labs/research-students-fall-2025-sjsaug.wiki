@@ -5,7 +5,16 @@ Name: STGFormer: Efficient Spatiotemporal Graph Transformer for Traffic Forecast
 
 ## Literature Review
 ### STGFormer
-Current traffic forecasting methods are not scalable - STGFormer aims to solve this. By combining 
+Current traffic forecasting methods are not scalable - most existing methods are tested on smaller datasets of a few hundred nodes, but real world problems require compatibility with higher datasets. For example, California's traffic system has nearly 20000 nodes (sensors in this case). STGFormer aims to bridge this compatibility gap by combining the more traditional approach of using GCNs/GNNs with a transformer and linear attention mechanism.
+
+### Attention Mechanism
+The authors use linear attention in place of a traditional softmax approach to achieve Q(N+T) complexity instead of O(TN^2+NT^2) ie. linear instead of quadratic.
+
+### Result
+The authors achieved some pretty incredible results, as listed on the paper:
+* Achieves 100x speedup and 99.8% reduction in GPU VRAM usage compared to STAEformer on California's 8600 sensor/node network.
+* Outperforms SOTE methods on both small-scale (PEMS) and large-scale (LargeST) benchmarks/datasets.
+* Uses significantly fewer parameters than competing methods while still outperforming them.
 
 ### Critique
-From my brief understanding, DTUMOS seems incredibly useful, especially when compared to other DT simulation systems. The authors were able to use DTUMOS to discover that there was a shortage of taxis in Seoul due to the effects COVID-19 had had on the taxi industry - they discovered the low supply resulted in a 76.78% call failure rate during late-night hours, and found that there needed to be a 50% increase in taxis to stabilize this. As Dr. Jiho mentioned in our first meeting, there are plans to integrate with public transportation systems, which will prove to be extremely beneficial to DTUMOS' usefulness and applicability. Another thing I noticed is that DTUMOS seems to use FIFO dispatch when dealing with large-scale systems, which, upon my limited research, could lead to significant performance constraints. 
+This is an important paper because it shows the limitations of research-based methods that are limited in scope (ie. test dataset size) and solves this issue in the area of traffic forecasting. I think it'll be paramount to keep scalability in mind when working on the Digital Twin project, especially because of the project's nature. The attention mechanism in the paper is extremely interesting, but unfortunately I'm able to grasp a very limited understanding of it since it's outside of my area of expertise. If it is applicable to my work in the future, I will be sure to further my understanding on it.

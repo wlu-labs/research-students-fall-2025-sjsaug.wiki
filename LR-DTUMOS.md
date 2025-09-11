@@ -4,7 +4,7 @@ Name: DTUMOS, digital twin for large-scale urban mobility operating system
 <br/>Authors: Hyeokju Yeon, Taebum Eom, Kitae Jang, Jiho Yeo
 
 ## Literature Review
-### Overview
+### DTUMOS
 DTUMOS is a simulation framework/engine for large-scale urban mobility systems, making use of digital twins. It uses real-world mobility data (taxi data, smart card data, road sensor data). It has dispatch & vehicle routing algorithms and can output performance/visual stats. It can simulate 20000+ vehicles and 400000+ daily requests, outperforming systems like Amodeus by 2x the speed. DTUMOS has been implemented on Seoul, NYC and Chicago.
 
 ### ETA Model

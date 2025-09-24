@@ -4,5 +4,5 @@
   - [DTUMOS](LR-DTUMOS)
   - [STGFormer](LR-STGFormer)
   - [TransETA](LR-TransETA)
-  - [Sentinel Agents] (LR-SentinelAgents)
+  - [SentinelAgents] (LR-SentinelAgents)
 - **Other**
